@@ -1,0 +1,23 @@
+# Unreal Engine generated directories, including plugin build products
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Content/Developers/
+
+# Local IDE state and generated project files
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcworkspace/
+*.xcodeproj/
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
